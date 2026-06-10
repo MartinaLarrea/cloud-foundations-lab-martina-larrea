@@ -3,7 +3,7 @@
 ## Formato
 
 ```text
-Decision:
+Decision: nose
 Contexto:
 Alternativas:
 Tradeoff:
